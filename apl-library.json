@@ -2,7 +2,7 @@
   "name": "xclim",
   "package": "xclim",
   "version": "1.0.0",
-  "title": "مكتبة xclim — مكتبة xclim للغة APL للغة APL",
+  "title": "مكتبة xclim للغة APL",
   "description": "مكتبة xclim للغة APL. كلمات عربية للغة APL تلف حزمة xclim.",
   "entry": "xclim_funcs.py",
   "license": "PSF-2.0",
