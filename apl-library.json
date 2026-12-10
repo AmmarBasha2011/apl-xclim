@@ -1,20 +1,20 @@
 {
-  "name": "xclim",
-  "package": "xclim",
-  "version": "1.0.0",
-  "title": "مكتبة xclim للغة APL",
-  "description": "مكتبة xclim للغة APL. كلمات عربية للغة APL تلف حزمة xclim.",
-  "entry": "xclim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xclim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xclim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xclim"
+ "name": "xclim",
+ "package": "xclim",
+ "version": "1.0.0",
+ "title": "مكتبة xclim للغة APL",
+ "description": "حساب مؤشّرات المناخ من بيانات Xarray بأسماء عربية: المؤشّرات والمقارنات.",
+ "entry": "xclim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xclim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xclim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xclim"
 }
